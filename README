@@ -1,0 +1,48 @@
+# Ana Gift Method
+
+Preact SPA that uses Google OAuth + Google Sheets as backend to track gift ideas by contact.
+
+## Setup
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Create `.env` from `.env.example` and set:
+- `VITE_GOOGLE_CLIENT_ID`
+- `VITE_GOOGLE_API_KEY`
+
+3. Start dev server:
+
+```bash
+npm run dev
+```
+
+## Usage
+
+1. Sign in with Google.
+2. Load a Google Sheet by URL or ID.
+3. The app expects sheets (tabs) named `Contacts` and `Gifts` and will initialize header rows automatically.
+4. Add contacts first, then add gifts by selecting a contact.
+
+## Data schema
+
+`Contacts` columns:
+- `ContactId`
+- `Name`
+- `Notes`
+- `CreatedAt`
+
+`Gifts` columns:
+- `GiftId`
+- `ContactId`
+- `ContactName`
+- `Idea`
+- `Occasion`
+- `Budget`
+- `Status`
+- `Url`
+- `Notes`
+- `CreatedAt`
